@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}New Post{% endblock %}
+{% block content %}
+  <h1>Create a Blog Post</h1>
+  <form method="post">
+    <p><input name="title" placeholder="Title" required style="width:100%;" /></p>
+    <p><input name="author" placeholder="Author" style="width:100%;" /></p>
+    <p><textarea name="body" placeholder="Write your post..." rows="5" required style="width:100%;"></textarea></p>
+    <button type="submit">Publish</button>
+  </form>
+{% endblock %}
